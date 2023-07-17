@@ -65,7 +65,3 @@ Transaction only needs to have up to three locks per page. Shared lock, Exclusiv
 ## Reference
 
 Cycle detection algorithms : [https://kesakiyo.tistory.com/15](https://kesakiyo.tistory.com/15)
-
-## Final code submission date
-
-Last commit before Dec 7, 2022 11:59pm GMT+900
